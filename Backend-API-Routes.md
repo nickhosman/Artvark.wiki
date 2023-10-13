@@ -345,3 +345,78 @@ Body:
   "error": "Unauthorized"
 }
 ```
+
+### EDIT A POST
+**Requires Authentication**
+
+**Method:** `PUT`  
+
+**Route:**  `/api/posts/:postId`
+
+**Successful Response:**  
+Status Code: `201`  
+Body:
+``` json
+{
+  "author": {
+    "email": "demo@aa.io", 
+    "firstName": "Demo", 
+    "id": 1, 
+    "lastName": "User", 
+    "profileImg": "https://creazilla-store.fra1.digitaloceanspaces.com/icons/7915728/user-icon-md.png", 
+    "username": "Demo"
+  }, 
+  "createdAt": "Wed, 11 Oct 2023 14:32:19 GMT", 
+  "id": 1, 
+  "likes": [
+    3
+  ], 
+  "numReactions": 2, 
+  "postImages": {
+    "1": {
+      "id": 1, 
+      "postId": 1, 
+      "preview": true, 
+      "url": "https://cdn.pixabay.com/photo/2021/04/26/01/39/trees-6207925_1280.jpg"
+    }, 
+    "2": {
+      "id": 2, 
+      "postId": 1, 
+      "preview": false, 
+      "url": "https://images.pexels.com/photos/1856455/pexels-photo-1856455.jpeg"
+    }
+  }, 
+  "previewImg": "https://cdn.pixabay.com/photo/2021/04/26/01/39/trees-6207925_1280.jpg", 
+  "title": "Happy Landscape", 
+  "updatedAt": "Wed, 11 Oct 2023 14:32:19 GMT"
+}
+```
+
+**Error Responses:**  
+Status Code: `404`  
+Body:  
+``` json
+{
+  "errors": "Post not found"
+}
+```
+
+Status Code: `401`  
+Body:  
+``` json
+{
+  "error": "Unauthorized"
+}
+```
+
+Status Code: `400`  
+Body:  
+``` json
+{
+  "errors": {
+    "title": "This field is required.",
+    "image1": "This field is required.",
+    "image2": "File does not have an approved extension: jpeg, pdf, jpg, png, webp, gif",
+  }
+}
+```
