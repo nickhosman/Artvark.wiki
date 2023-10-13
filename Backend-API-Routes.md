@@ -21,7 +21,7 @@ Body:
 ```
 
 **Error Response:**  
-Status Code: 401  
+Status Code: `401`  
 Body:  
 ``` json
 {
