@@ -1,11 +1,9 @@
 # Backend API Routes
 ## Auth Routes
-### GET CURRENT USER
-**Requires Authentication:** True  
-
+### AUTHENTICATE USER
 **Method:** GET  
 
-**Route:** /api/session  
+**Route:** /api/auth  
 
 **Successful Response:**  
 Status Code: 200 
