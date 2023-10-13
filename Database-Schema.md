@@ -1,1 +1,1 @@
-![image](https://github.com/nickhosman/Artvark/assets/116920331/dd9c7f09-0b79-4f43-8231-9a3076c380bd)
+![image](https://github.com/nickhosman/Artvark/assets/116920331/f8f0d41e-66d8-4c54-a263-660d1d6ac035)
