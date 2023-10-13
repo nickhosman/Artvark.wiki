@@ -279,9 +279,10 @@ Body:
 ```
 
 ### CREATE POST
+**Requires Authentication**  
 **Method:** `POST`  
 
-**Route:**  `/api/posts`
+**Route:**  `/api/posts/new`
 
 **Successful Response:**  
 Status Code: `201`  
@@ -308,5 +309,37 @@ Body:
     "image1": "This field is required.",
     "image2": "File does not have an approved extension: jpeg, pdf, jpg, png, webp, gif",
   }
+}
+```
+
+### DELETE A POST
+**Requires Authentication**  
+**Method:** `DELETE`  
+
+**Route:**  `/api/posts/:postId`
+
+**Successful Response:**  
+Status Code: `201`  
+Body:
+``` json
+{
+  "message": "Successfully deleted post."
+}
+```
+
+**Error Responses:**  
+Status Code: `404`  
+Body:  
+``` json
+{
+  "errors": "Post not found"
+}
+```
+
+Status Code: `401`  
+Body:  
+``` json
+{
+  "error": "Unauthorized"
 }
 ```
