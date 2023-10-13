@@ -1,12 +1,12 @@
 # Backend API Routes
 ## Auth Routes
 ### AUTHENTICATE USER
-**Method:** GET  
+**Method:** `GET`  
 
 **Route:** `/api/auth`  
 
 **Successful Response:**  
-Status Code: 200 
+Status Code: `200`  
 Body:  
 ``` json
 {
