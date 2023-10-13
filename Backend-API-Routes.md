@@ -270,10 +270,10 @@ Body:
 ```
 
 **Error Response:**  
-Status Code: `401`  
+Status Code: `404`  
 Body:  
 ``` json
 {
-  "errors": "Post not fount"
+  "errors": "Post not found."
 }
 ```
