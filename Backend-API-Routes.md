@@ -165,7 +165,7 @@ Body:
 ### GET POST DETAILS
 **Method:** `GET`  
 
-**Route:**  `/api/posts`
+**Route:**  `/api/posts/:postId`
 
 **Successful Response:**  
 Status Code: `200`  
@@ -275,5 +275,38 @@ Body:
 ``` json
 {
   "errors": "Post not found."
+}
+```
+
+### CREATE POST
+**Method:** `POST`  
+
+**Route:**  `/api/posts`
+
+**Successful Response:**  
+Status Code: `201`  
+Body:
+``` json
+{
+  "id": 1,
+  "username": "Demo",
+  "email": "demo@aa.io",
+  "firstName": "Demo",
+  "lastName": "User",
+  "profileImg": "https://image.com/123.jpeg",
+  "likes": []
+}
+```
+
+**Error Response:**  
+Status Code: `400`  
+Body:  
+``` json
+{
+  "errors": {
+    "title": "This field is required.",
+    "image1": "This field is required.",
+    "image2": "File does not have an approved extension: jpeg, pdf, jpg, png, webp, gif",
+  }
 }
 ```
