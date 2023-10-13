@@ -112,3 +112,66 @@ Body:
   }
 }
 ```
+
+## Post Routes
+### GET ALL POSTS
+**Method:** `GET`  
+
+**Route:**  `/api/posts`
+
+**Successful Response:**  
+Status Code: `200`  
+Body:
+``` json
+"1": {
+    "author": {
+      "email": "demo@aa.io", 
+      "firstName": "Demo", 
+      "id": 1, 
+      "lastName": "User", 
+      "profileImg": "https://creazilla-store.fra1.digitaloceanspaces.com/icons/7915728/user-icon-md.png", 
+      "username": "Demo"
+    }, 
+    "createdAt": "Wed, 11 Oct 2023 14:32:19 GMT", 
+    "id": 1, 
+    "likes": [
+      3
+    ], 
+    "numReactions": 2, 
+    "postImages": {
+      "1": {
+        "id": 1, 
+        "postId": 1, 
+        "preview": true, 
+        "url": "https://cdn.pixabay.com/photo/2021/04/26/01/39/trees-6207925_1280.jpg"
+      }, 
+      "2": {
+        "id": 2, 
+        "postId": 1, 
+        "preview": false, 
+        "url": "https://images.pexels.com/photos/1856455/pexels-photo-1856455.jpeg"
+      }
+    }, 
+    "previewImg": "https://cdn.pixabay.com/photo/2021/04/26/01/39/trees-6207925_1280.jpg", 
+    "title": "Happy Landscape", 
+    "updatedAt": "Wed, 11 Oct 2023 14:32:19 GMT"
+  }, 
+  "2": {...
+  }
+```
+
+**Error Response:**  
+Status Code: `401`  
+Body:  
+``` json
+{
+  "errors": {
+    "username": "Username is already in use.",
+    "email": "Email address is already in use.",
+    "password": "This field is required.",
+    "first_name": "This field is required.",
+    "last_name": "This field is required.",
+    "profile_img": "This field is required."
+  }
+}
+```
