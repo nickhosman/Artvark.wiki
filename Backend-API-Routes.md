@@ -19,3 +19,10 @@ Body:
   "likes": []
 }
 ```
+
+**Error Response:**
+Status Code: 401 
+Body:  
+``` json
+
+```
