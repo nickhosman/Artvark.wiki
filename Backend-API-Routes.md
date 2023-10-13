@@ -161,3 +161,110 @@ Body:
   }
 }
 ```
+
+### GET POST DETAILS
+**Method:** `GET`  
+
+**Route:**  `/api/posts`
+
+**Successful Response:**  
+Status Code: `200`  
+Body:
+``` json
+{
+  "author": {
+    "email": "demo@aa.io", 
+    "firstName": "Demo", 
+    "id": 1, 
+    "lastName": "User", 
+    "profileImg": "https://creazilla-store.fra1.digitaloceanspaces.com/icons/7915728/user-icon-md.png", 
+    "username": "Demo"
+  }, 
+  "createdAt": "Wed, 11 Oct 2023 14:32:19 GMT", 
+  "id": 1, 
+  "postImages": {
+    "1": {
+      "id": 1, 
+      "postId": 1, 
+      "preview": true, 
+      "url": "https://cdn.pixabay.com/photo/2021/04/26/01/39/trees-6207925_1280.jpg"
+    }, 
+    "2": {
+      "id": 2, 
+      "postId": 1, 
+      "preview": false, 
+      "url": "https://images.pexels.com/photos/1856455/pexels-photo-1856455.jpeg"
+    }
+  }, 
+  "reactions": {
+    "1": {
+      "author": {
+        "email": "marnie@aa.io", 
+        "firstName": "Marnie", 
+        "id": 2, 
+        "lastName": "Smith", 
+        "likes": [], 
+        "profileImg": "https://cdnstorage.sendbig.com/unreal/female.webp", 
+        "username": "marnie"
+      }, 
+      "content": "\ud83e\udd29\ud83d\udc40", 
+      "createdAt": "Wed, 11 Oct 2023 14:32:19 GMT", 
+      "id": 1, 
+      "postId": 1, 
+      "updatedAt": "Wed, 11 Oct 2023 14:32:19 GMT"
+    }, 
+    "4": {
+      "author": {
+        "email": "bobbie@aa.io", 
+        "firstName": "Bobbie", 
+        "id": 3, 
+        "lastName": "Jacobs", 
+        "likes": [
+          {
+            "author": {
+              "email": "demo@aa.io", 
+              "firstName": "Demo", 
+              "id": 1, 
+              "lastName": "User", 
+              "profileImg": "https://creazilla-store.fra1.digitaloceanspaces.com/icons/7915728/user-icon-md.png", 
+              "username": "Demo"
+            }, 
+            "createdAt": "Wed, 11 Oct 2023 14:32:19 GMT", 
+            "id": 1, 
+            "likes": [
+              3
+            ], 
+            "numReactions": 2, 
+            "postImages": {
+              "1": {
+                "id": 1, 
+                "postId": 1, 
+                "preview": true, 
+                "url": "https://cdn.pixabay.com/photo/2021/04/26/01/39/trees-6207925_1280.jpg"
+              }, 
+              "2": {
+                "id": 2, 
+                "postId": 1, 
+                "preview": false, 
+                "url": "https://images.pexels.com/photos/1856455/pexels-photo-1856455.jpeg"
+              }
+            }, 
+            "previewImg": "https://cdn.pixabay.com/photo/2021/04/26/01/39/trees-6207925_1280.jpg", 
+            "title": "Happy Landscape", 
+            "updatedAt": "Wed, 11 Oct 2023 14:32:19 GMT"
+          }
+        ], 
+        "profileImg": "https://images.pexels.com/photos/3482947/pexels-photo-3482947.jpeg", 
+        "username": "bobbie"
+      }, 
+      "content": "\ud83d\ude31\ud83d\udc80", 
+      "createdAt": "Wed, 11 Oct 2023 14:32:19 GMT", 
+      "id": 4, 
+      "postId": 1, 
+      "updatedAt": "Wed, 11 Oct 2023 14:32:19 GMT"
+    }
+  }, 
+  "title": "Happy Landscape", 
+  "updatedAt": "Wed, 11 Oct 2023 14:32:19 GMT"
+}
+```
