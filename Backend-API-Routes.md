@@ -600,3 +600,70 @@ Body:
   "errors": "Unauthorized"
 }
 ```
+
+## Like Routes
+### ADD LIKE TO POST
+**Authentication Required**
+
+**Method:** `POST`
+
+**Route:** `/api/posts/:postId/likes`
+
+**Successful Response:**  
+Status Code: `200`  
+Body:  
+``` json
+{
+  "message": "Successfully liked post"
+}
+```
+
+**Error Responses:**  
+Status Code: `404`  
+Body:  
+``` json
+{
+  "errors": "Post not found"
+}
+```
+
+Status Code: `400`  
+Body:  
+``` json
+{
+  "errors": "User already liked this post"
+}
+```
+
+### REMOVE LIKE FROM POST
+**Authentication Required**
+
+**Method:** `POST`
+
+**Route:** `/api/posts/:postId/likes`
+
+**Successful Response:**  
+Status Code: `200`  
+Body:  
+``` json
+{
+  "message": "Successfully removed like from post"
+}
+```
+
+**Error Responses:**  
+Status Code: `404`  
+Body:  
+``` json
+{
+  "errors": "Post not found"
+}
+```
+
+Status Code: `400`  
+Body:  
+``` json
+{
+  "errors": "User has not liked this post"
+}
+```
