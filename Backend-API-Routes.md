@@ -156,22 +156,7 @@ Body:
     "title": "Happy Landscape", 
     "updatedAt": "Wed, 11 Oct 2023 14:32:19 GMT"
   }, 
-  "2": {...
-  }
-```
-
-**Error Response:**  
-Status Code: `401`  
-Body:  
-``` json
-{
-  "errors": {
-    "username": "Username is already in use.",
-    "email": "Email address is already in use.",
-    "password": "This field is required.",
-    "first_name": "This field is required.",
-    "last_name": "This field is required.",
-    "profile_img": "This field is required."
+  "2": {
   }
 }
 ```
