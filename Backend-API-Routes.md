@@ -8,8 +8,12 @@
 Status Code: 200  
 ``` json
 {
-  "firstName": "John",
-  "lastName": "Smith",
-  "age": 25
+  "id": 1,
+  "username": "Demo",
+  "email": "demo@aa.io",
+  "firstName": "Demo",
+  "lastName": "User",
+  "profileImg": "https://image.com/123.jpeg",
+  "likes": []
 }
 ```
