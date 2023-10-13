@@ -8,6 +8,8 @@
 Status Code: 200  
 ``` json
 {
-  'id': 1, 'username': "Demo"
+  "firstName": "John",
+  "lastName": "Smith",
+  "age": 25
 }
 ```
