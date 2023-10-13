@@ -62,3 +62,17 @@ Body:
   }
 }
 ```
+
+### LOGOUT USER
+**Method:** `GET`  
+
+**Route:**  `/api/auth/logout`
+
+**Successful Response:**
+Status Code: `200`  
+Body:
+``` json
+{
+  "message": "User logged out"
+}
+```
