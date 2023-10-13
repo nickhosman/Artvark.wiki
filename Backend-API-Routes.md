@@ -157,6 +157,7 @@ Body:
     "updatedAt": "Wed, 11 Oct 2023 14:32:19 GMT"
   }, 
   "2": {
+    "author": {}
   }
 }
 ```
