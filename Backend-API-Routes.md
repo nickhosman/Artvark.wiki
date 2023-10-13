@@ -26,7 +26,7 @@ Body:
 ``` json
 {
   "errors": {
-  "authentication": "Unauthorized"
+    "authentication": "Unauthorized"
   }
 }
 ```
