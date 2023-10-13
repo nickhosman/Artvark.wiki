@@ -20,7 +20,7 @@ Body:
 }
 ```
 
-**Error Response:**
+**Error Response:**  
 Status Code: 401 
 Body:  
 ``` json
@@ -51,7 +51,7 @@ Body:
 }
 ```
 
-**Error Response:**
+**Error Response:**  
 Status Code: `401`  
 Body:  
 ``` json
@@ -97,7 +97,7 @@ Body:
 }
 ```
 
-**Error Response:**
+**Error Response:**  
 Status Code: `401`  
 Body:  
 ``` json
