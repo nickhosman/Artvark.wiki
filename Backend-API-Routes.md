@@ -463,10 +463,11 @@ Body:
 ### ADD REACTION TO POST
 **Authentication Required**
 
-**Method:** `GET`  
+**Method:** `POST`  
 
 **Route:**  `/api/posts/:postId/reactions`
 
+**Successful Response:**  
 Status Code: `201`  
 Body:
 ``` json
@@ -487,5 +488,82 @@ Body:
     "postId": 1, 
     "updatedAt": "Wed, 11 Oct 2023 14:32:19 GMT"
   }
+}
+```
+
+**Error Responses:**  
+Status Code: `400`  
+Body:  
+``` json
+{
+  "errors": {
+    "content": "This field is required."
+  }
+}
+```
+
+Status Code: `404`  
+Body:  
+``` json
+{
+  "errors": "Post not found"
+}
+```
+
+### EDIT A REACTION
+**Authentication Required**  
+
+**Method:** `PUT`  
+
+**Route:** `/api/reactions/:reactionId`
+
+**Successful Response:**  
+Status Code: `200`  
+Body:  
+``` json
+{
+  "1": {
+    "author": {
+      "email": "marnie@aa.io", 
+      "firstName": "Marnie", 
+      "id": 2, 
+      "lastName": "Smith", 
+      "likes": [], 
+      "profileImg": "https://cdnstorage.sendbig.com/unreal/female.webp", 
+      "username": "marnie"
+    }, 
+    "content": "\ud83e\udd29\ud83d\udc40", 
+    "createdAt": "Wed, 11 Oct 2023 14:32:19 GMT", 
+    "id": 1, 
+    "postId": 1, 
+    "updatedAt": "Wed, 11 Oct 2023 14:32:19 GMT"
+  }
+}
+```
+
+**Error Responses:**  
+Status Code: `400`  
+Body:  
+``` json
+{
+  "errors": {
+    "content": "This field is required."
+  }
+}
+```
+
+Status Code: `404`  
+Body:  
+``` json
+{
+  "errors": "Reaction not found"
+}
+```
+
+Status Code: `401`  
+Body:  
+``` json
+{
+  "errors": "Unauthorized"
 }
 ```
