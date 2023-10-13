@@ -24,5 +24,9 @@ Body:
 Status Code: 401 
 Body:  
 ``` json
-
+{
+  "errors": {
+  "authentication": "Unauthorized"
+  }
+}
 ```
