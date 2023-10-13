@@ -21,7 +21,7 @@ Body:
 ```
 
 **Error Response:**  
-Status Code: 401 
+Status Code: 401  
 Body:  
 ``` json
 {
@@ -36,7 +36,7 @@ Body:
 
 **Route:**  `/api/auth/login`
 
-**Successful Response:**
+**Successful Response:**  
 Status Code: `200`  
 Body:
 ``` json
@@ -68,7 +68,7 @@ Body:
 
 **Route:**  `/api/auth/logout`
 
-**Successful Response:**
+**Successful Response:**  
 Status Code: `200`  
 Body:
 ``` json
@@ -82,7 +82,7 @@ Body:
 
 **Route:**  `/api/auth/signup`
 
-**Successful Response:**
+**Successful Response:**  
 Status Code: `200`  
 Body:
 ``` json
