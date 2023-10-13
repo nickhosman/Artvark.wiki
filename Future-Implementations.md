@@ -1,6 +1,4 @@
 # Future Implementations
-## 3. Likes
-* Logged in users can like and unlike posts.
 ## 4. Themes
 * Logged in users can switch color themes for the site
 * Logged in users can create their own custom color themes that they can then use.
