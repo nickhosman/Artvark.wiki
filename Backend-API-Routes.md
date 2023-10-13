@@ -567,3 +567,36 @@ Body:
   "errors": "Unauthorized"
 }
 ```
+
+### DELETE A REACTION
+**Authentication Required**  
+
+**Method:** `DELETE`  
+
+**Route:** `/api/reactions/:reactionId`
+
+**Successful Response:**  
+Status Code: `200`  
+Body:  
+``` json
+{
+  "message": "Successfully deleted reaction"
+}
+```
+
+**Error Responses:**  
+Status Code: `404`  
+Body:  
+``` json
+{
+  "errors": "Reaction not found"
+}
+```
+
+Status Code: `401`  
+Body:  
+``` json
+{
+  "errors": "Unauthorized"
+}
+```
