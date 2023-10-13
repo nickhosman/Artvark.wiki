@@ -3,7 +3,7 @@
 ### AUTHENTICATE USER
 **Method:** GET  
 
-**Route:** /api/auth  
+**Route:** `/api/auth`  
 
 **Successful Response:**  
 Status Code: 200 
@@ -30,3 +30,8 @@ Body:
   }
 }
 ```
+
+### LOGIN USER
+**Method:**  
+
+**Route:**  ``
