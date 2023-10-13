@@ -8,7 +8,6 @@
 Status Code: 200  
 ``` json
 {
-  'id': 1,
-  'username': Demo
+  'id': 1, 'username': "Demo"
 }
 ```
