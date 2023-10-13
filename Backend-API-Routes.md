@@ -32,8 +32,18 @@ Body:
 ```
 
 ### LOGIN USER
-**Method:**  
+**Method:** `POST`  
 
-**Route:**  ``
+**Route:**  `/`
 
 **Successful Response:**
+Status Code: 
+Body:
+``` json
+```
+
+**Error Response:**
+Status Code: 
+Body:  
+``` json
+```
