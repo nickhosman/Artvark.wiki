@@ -6,6 +6,7 @@
 **Route:** /api/session  
 **Successful Response:**  
 Status Code: 200  
+Body:  
 ``` json
 {
   "id": 1,
