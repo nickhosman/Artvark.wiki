@@ -2,10 +2,13 @@
 ## Auth Routes
 ### GET CURRENT USER
 **Requires Authentication:** True  
+
 **Method:** GET  
+
 **Route:** /api/session  
+
 **Successful Response:**  
-Status Code: 200  
+Status Code: 200 
 Body:  
 ``` json
 {
