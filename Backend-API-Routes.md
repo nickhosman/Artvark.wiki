@@ -420,3 +420,33 @@ Body:
   }
 }
 ```
+
+## Reaction Routes
+### GET REACTIONS BY POST ID
+**Method:** `GET`  
+
+**Route:**  `/api/posts/:postId/reactions`
+
+**Successful Response:**  
+Status Code: `201`  
+Body:
+``` json
+{
+  "1": {
+    "author": {
+      "email": "marnie@aa.io", 
+      "firstName": "Marnie", 
+      "id": 2, 
+      "lastName": "Smith", 
+      "likes": [], 
+      "profileImg": "https://cdnstorage.sendbig.com/unreal/female.webp", 
+      "username": "marnie"
+    }, 
+    "content": "\ud83e\udd29\ud83d\udc40", 
+    "createdAt": "Wed, 11 Oct 2023 14:32:19 GMT", 
+    "id": 1, 
+    "postId": 1, 
+    "updatedAt": "Wed, 11 Oct 2023 14:32:19 GMT"
+  }, 
+}
+```
