@@ -268,3 +268,12 @@ Body:
   "updatedAt": "Wed, 11 Oct 2023 14:32:19 GMT"
 }
 ```
+
+**Error Response:**  
+Status Code: `401`  
+Body:  
+``` json
+{
+  "errors": "Post not fount"
+}
+```
