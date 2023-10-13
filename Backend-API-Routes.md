@@ -279,7 +279,8 @@ Body:
 ```
 
 ### CREATE POST
-**Requires Authentication**  
+**Requires Authentication**
+
 **Method:** `POST`  
 
 **Route:**  `/api/posts/new`
@@ -313,7 +314,8 @@ Body:
 ```
 
 ### DELETE A POST
-**Requires Authentication**  
+**Requires Authentication**
+
 **Method:** `DELETE`  
 
 **Route:**  `/api/posts/:postId`
