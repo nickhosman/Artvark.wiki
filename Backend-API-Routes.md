@@ -6,7 +6,7 @@
 **Route:** /api/session  
 **Successful Response:**  
 Status Code: 200  
-`
+` json
 {
   'id': 1,
   'username': Demo
