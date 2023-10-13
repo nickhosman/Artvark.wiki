@@ -35,3 +35,5 @@ Body:
 **Method:**  
 
 **Route:**  ``
+
+**Successful Response:**
