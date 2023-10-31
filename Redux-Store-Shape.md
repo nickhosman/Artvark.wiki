@@ -58,7 +58,9 @@
       id: 1,
       lastName: "User",
       profileImg: "https://www.someurl.com/1234342.png",
-      username: "Demolition"
+      username: "Demolition",
+      likes: [],
+      following: []
     }
   }
 }
