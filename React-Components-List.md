@@ -1,7 +1,9 @@
 # React Components List
 * About()
 * DeleteModal()
+* Following()
 * Home()
+* ImageModal()
 * Landing()
 * LoginFormModal()
 * LeftNav()
@@ -15,4 +17,5 @@
 * ReactionModal()
 * SignupFormModal()
 * ThemesModal()
+* UserPage()
 * UserCard()
