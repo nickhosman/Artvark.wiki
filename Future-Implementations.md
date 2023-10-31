@@ -1,6 +1,5 @@
 # Future Implementations
 ## 4. Themes
-* Logged in users can switch color themes for the site
 * Logged in users can create their own custom color themes that they can then use.
 # Bonus Features
 ## 5. Tags / Search
